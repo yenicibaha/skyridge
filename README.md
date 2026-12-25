@@ -1,4 +1,8 @@
-# SkyRidge
+<p align="center"><img src="images/cover.jpg" alt="SkyRidge: a physics-based party game on floating islands"></p>
+
+<p align="center"><b>Slap your rivals off the island. The last one standing wins.</b></p>
+
+<p align="center"><a href="#the-game">The game</a> · <a href="#my-part">My part</a></p>
 
 A physics-based party game set on floating islands, made with Unity 6. There are no weapons: you slap, shove, grab and throw your rivals over the edge. The last one standing wins.
 
